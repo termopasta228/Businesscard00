@@ -1,0 +1,34 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="720" d:DesignHeight="480"
+        CanResize="False"
+        x:Class="Businesscard00.MainWindow"
+        Title="Моя визитка">
+
+	<StackPanel>
+		<StackPanel Margin="20" Spacing="10">
+			<TextBlock Text="Вася Пупкин"
+                       FontSize="25"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"/>
+			<TextBlock Text="Junior C# Developer"
+                       FontSize="16"
+                       Foreground="Gray"
+                       HorizontalAlignment="Center"/>
+			<TextBlock x:Name="ContactInfoText"
+                       Text=""
+                       Foreground="Blue"
+                       HorizontalAlignment="Center"
+                       Margin="0,20,0,0"/>
+		</StackPanel>
+
+		<StackPanel Margin="20" Spacing="10">
+			<Button x:Name="ActionBtn"
+                    Content="Связаться со мной"
+                    HorizontalAlignment="Center"
+                    Click="ShowContact_Click"/>
+		</StackPanel>
+	</StackPanel>
+</Window>
